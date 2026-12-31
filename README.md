@@ -9,7 +9,7 @@
 ### Contributions
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/22c55e/rohanshekokar7" alt="Rohan Shekokar's Green Contribution Graph" width="100%" />
+  <img src="https://ghchart.rshah.org/3b82f6/rohanshekokar7" alt="Rohan Shekokar's Blue Contribution Graph" width="100%" />
 </p>
 
 <p align="right"><sub>Last 52 weeks of activity · 585 in the last year</sub></p>
